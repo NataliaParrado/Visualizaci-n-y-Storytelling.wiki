@@ -1,0 +1,1 @@
+En este documento se describen los pasos iniciales para utilizar la fuente de datos obtenida de _Ask a Manager_ sobre profesionales encuestados en todo el mundo, acerca de su nivel salarial.
